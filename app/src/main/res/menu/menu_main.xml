@@ -1,0 +1,21 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/home"
+        android:title="Home"/>
+    <item
+        android:id="@+id/flight_tracker"
+        android:title="Flight Tracker"/>
+    <item
+        android:id="@+id/account"
+        android:title="Account"/>
+    <item
+        android:id="@+id/logout"
+        android:title="Logout"/>
+    <item
+        android:id="@+id/notifications"
+        android:title="Notifications"/>
+    <item
+        android:id="@+id/about"
+        android:title="About"/>
+</menu>
+

@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">FlightPredictionApp</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="airline">Airline</string>
+    <string name="flight_number">Flight Number</string>
+    <string name="date">Date</string>
+    <string name="search">Search</string>
+    <string name="city">City</string>
+    <string name="start_date">Start Date</string>
+    <string name="end_date">End Date</string>
+    <string name="get_weather">Get Weather</string>
+    <string name="weather_forecast">Weather Forecast</string>
+    <string name="prediction">Prediction</string>
+    <string name="flight_tracker">Flight Tracker</string>
+    <string name="ticket_search">Ticket Search</string>
+    <string name="home">HOME</string>
+    <string name="account">ACCOUNT</string>
+    <string name="logout">LOGOUT</string>
+    <string name="logo_desc">Predict2fly Logo</string>
+    <string name="notification_desc">Notifications</string>
+    <string name="about_us">About Us</string>
+    <string name="our_vision">Our Vision</string>
+    <string name="founded_info">Founded in 2024, Predict2fly is a platform transforming how travelers book flights. We use advanced technology and machine learning to provide insights on flight delays, ticket prices, and travel optimization.</string>
+    <string name="vision_info">We aim to make travel planning easier and more cost-effective, helping travelers navigate flight options and reduce stress through innovative solutions.</string>
+    <string name="what_we_do">What We Do</string>
+    <string name="what_we_do_info">We predict flight arrival times, ticket prices, and cancellation risks. Our platform also helps users find the best flight options and provides real-time weather updates.</string>
+    <string name="key_features">Key Features</string>
+    <string name="key_features_info">• Arrival time predictions\n• Ticket price forecasts\n• Cancellation risk analysis\n• Flight optimization tools\n• Weather updates</string>
+    <string name="our_technology">Our Technology</string>
+    <string name="our_technology_info">We use Java Spring Boot for web development and Android for mobile platforms. Our technology delivers accurate predictions using APIs and historical flight data.</string>
+    <string name="extra_features">Extra Features</string>
+    <string name="extra_features_info">• Weather system integration\n• Permissions management\n• Blockchain integration (optional)</string>
+    <string name="our_team">Our Team</string>
+    <string name="our_team_info">Our diverse team of experts in data science, software development, and user experience design is dedicated to improving travel experiences.</string>
+    <string name="join_us">Join Us</string>
+    <string name="join_us_info">Explore our platform to find the best flight deals or learn more about our technology. For more information, contact us or visit our website.</string>
+    <string name="notifications">You have no new notifications.</string>
+    <string name="menu_desc">Menu</string>
+</resources>
+
+
+
